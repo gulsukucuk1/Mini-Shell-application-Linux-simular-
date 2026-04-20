@@ -16,7 +16,7 @@ Robust Error Handling: Maintenance of system stability during invalid commands o
  Installation and Usage
 Ensure Python is installed on your system.
 
-Clone the repository: git clone https://github.com/username/MiniShell.git
+Clone the repository: git clone https://github.com/gulsukucuk1/Mini-Shell-application-Linux-simular-
 
 Navigate to the directory: cd MiniShell
 
